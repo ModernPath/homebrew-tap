@@ -5,19 +5,19 @@ class Modernpath < Formula
   desc "Connect your local development environment to ModernPath for AI-powered codebase analysis"
   homepage "https://modernpath.ai"
   license "MIT"
-  version "0.31.0"
+  version "0.32.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/modernpath/cli/releases/download/v#{version}/modernpath-darwin-arm64.tar.gz"
-      sha256 "2a3a99b4bc83666e54359603699cdae6c33a990914cf207787f8b232a572cd55"
+      sha256 "ac93087c3683ca4bf5f088b1b1dfdcf82c37529f4089ed3e0e3271b81d4964ca"
 
       def install
         bin.install "modernpath"
       end
     else
       url "https://github.com/modernpath/cli/releases/download/v#{version}/modernpath-darwin-amd64.tar.gz"
-      sha256 "b574d0d3b674805b0bdb86f67d28c7dbed620919d6f7d391512f2b79de697e52"
+      sha256 "96f5b17c305dd28b4c9248ab797c82f4271201f1021440995a699002ad06d2eb"
 
       def install
         bin.install "modernpath"
@@ -28,14 +28,14 @@ class Modernpath < Formula
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/modernpath/cli/releases/download/v#{version}/modernpath-linux-arm64.tar.gz"
-      sha256 "57cd845ceeaf760f89b354272092e6cde211b1e85bf8d5c4aeb04ba75a705a4a"
+      sha256 "e19162a4f7285a7ec4790a53a42176a1a53b0016bcc8292d108d2ff29009911b"
 
       def install
         bin.install "modernpath"
       end
     else
       url "https://github.com/modernpath/cli/releases/download/v#{version}/modernpath-linux-amd64.tar.gz"
-      sha256 "9ddfb9a8be90e586e13c77f1a07a4443c21f2d4d921f9cef29a514526babc62a"
+      sha256 "37ca942ef128e3aaa9a5fce560f83f9a31a0778a74582da38fda80cffb09cf02"
 
       def install
         bin.install "modernpath"
